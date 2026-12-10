@@ -4,6 +4,6 @@ from sklearn.tree import DecisionTreeClassifier
 
 
 def train_tree_model(X_train, y_train, max_depth=10):
-    """Train a decision tree. max_depth limits how many questions it can ask."""
-    model = DecisionTreeClassifier(max_depth=max_depth, random_state=123)
-    return model.fit(X_train, y_train)
+    """trains the dt model"""
+    model = DecisionTreeClassifier(max_depth=max_depth, random_state=123) #creates tree, and just limit the depth
+    return model.fit(X_train, y_train) #just train the model
