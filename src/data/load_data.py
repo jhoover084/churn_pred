@@ -7,7 +7,7 @@ def load_dataset(file_path: str) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
-    df = load_dataset("data/raw/train.csv") #loads the training data as a test
+    df = load_dataset("src/data/raw/train.csv") #loads the training data as a test
     #prints metrics to make sure it looks right
     print(df.shape)  
     print(df.head())
