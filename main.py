@@ -18,8 +18,8 @@ random.seed(123)
 
 def main() -> None:
     print("Loads Dataset")
-    train_df = load_dataset("data/raw/train.csv") #loading training data
-    test_df = load_dataset("data/raw/test.csv") #loading test data
+    train_df = load_dataset("src/data/raw/train.csv") #loading training data
+    test_df = load_dataset("src/data/raw/test.csv") #loading test data
     
     print("Cleans Data")
     train_df = clean_dataset(train_df) #cleans data
@@ -30,8 +30,8 @@ def main() -> None:
     y = train_df["Churn"] #makes the target column
     X_test = build_features(test_df, columns=X.columns) #builds test features with same columns
     
-    X.to_csv("data/processed/train.csv", index=False) #saves training features
-    X_test.to_csv("data/processed/test.csv", index=False) #saves test features
+    X.to_csv("src/data/processed/train.csv", index=False) #saves training features
+    X_test.to_csv("src/data/processed/test.csv", index=False) #saves test features
     
     #just making sure everything looks fine before we continue
     print("X shape:", X.shape)
